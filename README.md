@@ -1,2 +1,2 @@
 # capabilities
-merge multiple classes (or behaviors) into one target class
+Merge multiple classes (or behaviors) into one target class
